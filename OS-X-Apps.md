@@ -15,3 +15,5 @@ My top several Mac apps (in no particular order) that I use on a daily basis:
 - [Evernote](https://evernote.com/)
 - [Unclutter](http://unclutterapp.com/)
 - [gfxCardStatus](https://gfx.io/)
+- [CheatSheet](https://www.mediaatelier.com/CheatSheet/)
+- [DaisyDisk](https://daisydiskapp.com/)
