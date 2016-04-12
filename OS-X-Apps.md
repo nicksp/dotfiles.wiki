@@ -17,3 +17,5 @@ My top several Mac apps (in no particular order) that I use on a daily basis:
 - [gfxCardStatus](https://gfx.io/)
 - [CheatSheet](https://www.mediaatelier.com/CheatSheet/)
 - [DaisyDisk](https://daisydiskapp.com/)
+- [Transmission](https://www.transmissionbt.com/download/)
+- [Sequel Pro](http://www.sequelpro.com/)
