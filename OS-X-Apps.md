@@ -2,16 +2,19 @@ Software developers and designers are constantly searching for ways to optimise 
 
 My top several Mac apps (in no particular order) that I use on a daily basis:
 
+- [zsh](http://www.zsh.org/) + [Oh my Zsh](http://ohmyz.sh/) to speed up terminal workflow
 - [Fantastical 2](https://flexibits.com/fantastical)
 - [CleanMyMac 3](http://macpaw.com/cleanmymac)
 - [Photoshop](http://www.adobe.com/products/photoshop.html) / [Affinity Designer] (https://affinity.serif.com/en-us/designer/)
 - [Adobe Lightroom](http://www.adobe.com/products/photoshop-lightroom.html) / [Aurora HDR](http://aurorahdr.com/)
 - [Alfred 2](https://www.alfredapp.com/)
 - [ImageOptim](https://imageoptim.com/)
+- [ImageAlpha](https://pngmini.com/)
 - [Atom](https://atom.io/)
 - [WebStorm](https://www.jetbrains.com/webstorm/)
 - [Airmail](http://airmailapp.com/)
 - [Marked 2](http://marked2app.com/)
+- [Dash](https://kapeli.com/dash)
 - [Evernote](https://evernote.com/)
 - [Unclutter](http://unclutterapp.com/)
 - [gfxCardStatus](https://gfx.io/)
@@ -19,3 +22,10 @@ My top several Mac apps (in no particular order) that I use on a daily basis:
 - [DaisyDisk](https://daisydiskapp.com/)
 - [Transmission](https://www.transmissionbt.com/download/)
 - [Sequel Pro](http://www.sequelpro.com/)
+- [SQLPro](https://www.sqlitepro.com/)
+- [Robomongo](https://robomongo.org/)
+- [SourceTree](https://www.sourcetreeapp.com/)
+- [Characters](http://getcharacters.com/)
+- [HyperDock](https://bahoom.com/hyperdock)
+- [The Unarchiver](http://unarchiver.c3.cx/unarchiver)
+- [ColorSnapper 2](http://colorsnapper.com/)
