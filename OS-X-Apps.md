@@ -15,6 +15,7 @@ My top several Mac apps (in no particular order) that I use on a daily basis:
 - [Airmail](http://airmailapp.com/)
 - [Marked 2](http://marked2app.com/)
 - [Dash](https://kapeli.com/dash)
+- [1Password](https://1password.com/)
 - [Evernote](https://evernote.com/)
 - [Unclutter](http://unclutterapp.com/)
 - [gfxCardStatus](https://gfx.io/)
