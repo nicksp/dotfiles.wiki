@@ -30,6 +30,7 @@ My top several Mac apps (in no particular order) that I use on a daily basis:
 - [Wunderlist](https://www.wunderlist.com/)
 - [1Password](https://1password.com/)
 - [Evernote](https://evernote.com/)
+- [Pomodoro Time Manager](http://pomodoro.desappstre.com/)
 - [Dropbox](https://www.dropbox.com/install)
 - [Spectacle](https://www.spectacleapp.com/) — window management application
 - [Fantastical 2](https://flexibits.com/fantastical)
