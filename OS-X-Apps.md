@@ -79,4 +79,5 @@ My top several Mac apps (in no particular order) that I use on a daily basis:
 
 <hr />
 
-**Obsolete:** [Unclutter](http://unclutterapp.com/), [CheatSheet](https://www.mediaatelier.com/CheatSheet/), [Transmission](https://www.transmissionbt.com/download/)
+**Obsolete:** [Unclutter](http://unclutterapp.com/), [CheatSheet](https://www.mediaatelier.com/CheatSheet/), [Transmission](https://www.transmissionbt.com/download/), [Pomodoro Time Pro
+](http://xwavesoft.com/pomodoro-timer-pro-for-iphone-ipad-mac-os-x.html)
