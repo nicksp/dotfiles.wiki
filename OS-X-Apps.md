@@ -19,17 +19,26 @@ My top several Mac apps (in no particular order) that I use on a daily basis:
 
 ## Database Management
 
+### GUI
+
 - [Sequel Pro](http://www.sequelpro.com/) — MySQL
 - [SQLPro](https://www.sqlitepro.com/) — SQLite
 - [Robomongo](https://robomongo.org/) — MongoDB
-- [MongoChef](http://3t.io/mongochef/) — MongoDB
+- [Postico](https://eggerapps.at/postico/) — PostgreSQL
+- [Redis Desktop Manager](https://redisdesktop.com/) — Redis
 
+### Launchers
+
+- [mongoDB.app](http://gcollazo.github.io/mongodbapp/) — MongoDB runner
+- [Postgres.app](http://postgresapp.com/) — PostgreSQL runner
+- [Redis.app](https://jpadilla.github.io/redisapp/) — Redis runner
 
 ## Productivity
 
 - [Wunderlist](https://www.wunderlist.com/)
 - [1Password](https://1password.com/)
 - [Evernote](https://evernote.com/)
+- [Tadam](http://tadamapp.com/) — simple Pomodoro timer
 - [Pomodoro Time Manager](http://pomodoro.desappstre.com/)
 - [Dropbox](https://www.dropbox.com/install)
 - [Spectacle](https://www.spectacleapp.com/) — window management application
@@ -40,13 +49,13 @@ My top several Mac apps (in no particular order) that I use on a daily basis:
 
 ## Network
 
+- [Postman](https://www.getpostman.com/) — API workflow
 - [Airmail 3](http://airmailapp.com/)
 - [Skype](https://www.skype.com/en/download-skype/skype-for-computer/)
 - [Slack](https://slack.com/)
 - [µTorrent] (http://www.utorrent.com/intl/en/)
 - [Gyazo](https://gyazo.com/)
 - [Transmit 4](https://panic.com/transmit/)
-
 
 ## Writing
 
@@ -56,6 +65,7 @@ My top several Mac apps (in no particular order) that I use on a daily basis:
 ## Graphics
 
 - [Xee³](http://xee.c3.cx/) — convenient image viewer and browser
+- [Sketch](https://www.sketchapp.com/)
 - [Adobe Photoshop CC](http://www.adobe.com/products/photoshop.html)
 - [Affinity Designer] (https://affinity.serif.com/en-us/designer/)
 - [ImageOptim](https://imageoptim.com/)
@@ -75,9 +85,8 @@ My top several Mac apps (in no particular order) that I use on a daily basis:
 - [The Unarchiver](http://unarchiver.c3.cx/unarchiver)
 - [DaisyDisk](https://daisydiskapp.com/)
 - [HyperDock](https://bahoom.com/hyperdock)
-- [gfxCardStatus](https://gfx.io/)
 
 <hr />
 
 **Obsolete:** [Unclutter](http://unclutterapp.com/), [CheatSheet](https://www.mediaatelier.com/CheatSheet/), [Transmission](https://www.transmissionbt.com/download/), [Pomodoro Time Pro
-](http://xwavesoft.com/pomodoro-timer-pro-for-iphone-ipad-mac-os-x.html)
+](http://xwavesoft.com/pomodoro-timer-pro-for-iphone-ipad-mac-os-x.html), [gfxCardStatus](https://gfx.io/)
