@@ -13,9 +13,10 @@ My top several Mac apps (in no particular order) that I use on a daily basis:
 - [Atom](https://atom.io/) — text editor which is perfect for small apps and text operations.
 - [Tower 2](https://www.git-tower.com/) / Terminal — powerful Git client
 - [Dash](https://kapeli.com/dash)
+- [Patterns](https://krillapps.com/patterns/) — The regex app
 - [Characters](http://getcharacters.com/)
 - [ColorSnapper 2](http://colorsnapper.com/)
-- [RulerSwift](http://www.tangyc.top/rulerswift/intro.html) — screen measuring tool
+- [RulerSwift](http://www.tangyc.top/rulpoerswift/intro.html) — screen measuring tool
 
 ## Database Management
 
@@ -39,6 +40,7 @@ My top several Mac apps (in no particular order) that I use on a daily basis:
 - [1Password](https://1password.com/)
 - [Evernote](https://evernote.com/)
 - [Tadam](http://tadamapp.com/) — simple Pomodoro timer
+- [HazeOver](https://hazeover.com/) — Turn distractions down and focus on your current task.
 - [Pomodoro Time Manager](http://pomodoro.desappstre.com/)
 - [Dropbox](https://www.dropbox.com/install)
 - [Spectacle](https://www.spectacleapp.com/) — window management application
@@ -53,9 +55,10 @@ My top several Mac apps (in no particular order) that I use on a daily basis:
 - [Airmail 3](http://airmailapp.com/)
 - [Skype](https://www.skype.com/en/download-skype/skype-for-computer/)
 - [Slack](https://slack.com/)
+- [Telegram](https://telegram.org/) — Modern messaging client
 - [µTorrent] (http://www.utorrent.com/intl/en/)
 - [Gyazo](https://gyazo.com/)
-- [Transmit 4](https://panic.com/transmit/)
+- [Commander One PRO](http://mac.eltima.com/file-manager.html) — Dual-pane file manager for Mac
 
 ## Writing
 
@@ -66,21 +69,24 @@ My top several Mac apps (in no particular order) that I use on a daily basis:
 
 - [Xee³](http://xee.c3.cx/) — convenient image viewer and browser
 - [Sketch](https://www.sketchapp.com/)
-- [Adobe Photoshop CC](http://www.adobe.com/products/photoshop.html)
+- [Adobe Photoshop CC](http://www.adobe.com/creativecloud/photography.html) — Adobe CC Photography plan
 - [Affinity Designer] (https://affinity.serif.com/en-us/designer/)
 - [ImageOptim](https://imageoptim.com/)
 - [ImageAlpha](https://pngmini.com/)
 
 ## Photography
 
-- [Adobe Lightroom CC](http://www.adobe.com/products/photoshop-lightroom.html)
-- [Aurora HDR](http://aurorahdr.com/)
+- [Adobe Lightroom CC](http://www.adobe.com/creativecloud/photography.html) — Adobe CC Photography plan
+- [Luminar](https://macphun.com/luminar) — Supercharged photo editor
+- [Aurora HDR 2017](https://aurorahdr.com/) — The world's most advanced HDR photo editor for Mac
 
 ## Misc
 
 - [Elmedia Player](http://mac.eltima.com/media-player.html)
 - [Noizio](http://noiz.io/)
+- [VOX](https://vox.rocks/mac-music-player) — Music Player & SoundCloud Streamer
 - [CleanMyMac 3](http://macpaw.com/cleanmymac)
+- [CapsLocker](https://itunes.apple.com/de/app/capslocker-feststelltasten/id1102304865?mt=12) — handy Caps Lock notifications
 - [Gemini 2](http://macpaw.com/gemini)
 - [The Unarchiver](http://unarchiver.c3.cx/unarchiver)
 - [DaisyDisk](https://daisydiskapp.com/)
@@ -89,4 +95,4 @@ My top several Mac apps (in no particular order) that I use on a daily basis:
 <hr />
 
 **Obsolete:** [Unclutter](http://unclutterapp.com/), [CheatSheet](https://www.mediaatelier.com/CheatSheet/), [Transmission](https://www.transmissionbt.com/download/), [Pomodoro Time Pro
-](http://xwavesoft.com/pomodoro-timer-pro-for-iphone-ipad-mac-os-x.html), [gfxCardStatus](https://gfx.io/)
+](http://xwavesoft.com/pomodoro-timer-pro-for-iphone-ipad-mac-os-x.html), [gfxCardStatus](https://gfx.io/), [Transmit 4](https://panic.com/transmit/)
