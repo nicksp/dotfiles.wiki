@@ -10,7 +10,7 @@ My top several Mac apps (in no particular order) that I use on a daily basis:
 ## Development Routines
 
 - [WebStorm](https://www.jetbrains.com/webstorm/) — main IDE for mid-level/large projects
-- [Atom](https://atom.io/) — text editor which is perfect for small apps and text operations.
+- [Visual Studio Code](https://code.visualstudio.com/) — super lightweight and flexible text editor which is perfect for small apps and text operations.
 - [Tower 2](https://www.git-tower.com/) / Terminal — powerful Git client
 - [Dash](https://kapeli.com/dash)
 - [Patterns](https://krillapps.com/patterns/) — The regex app
