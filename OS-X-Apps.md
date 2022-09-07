@@ -32,7 +32,7 @@ My top several Mac apps (in no particular order) that I use on a daily basis:
 - [1Password](https://1password.com/) — passwords, credit cards, and other secure documents and notes.
 - [Notion](https://www.notion.so/) — tons of stuff: project planning, meeting notes, public documents.
 - [Tadam](http://tadamapp.com/) — simple Pomodoro timer
-- [HazeOver](https://hazeover.com/) — Turn distractions down and focus on your current task.
+- [HazeOver](https://hazeover.com/) — turn distractions down and focus on your current task.
 - [Rectangle](https://rectangleapp.com/) — window management application
 - [Bartender](https://www.macbartender.com/)
 - [Itsycal](https://www.mowglii.com/itsycal/) — a tiny menu bar calendar
@@ -49,7 +49,7 @@ My top several Mac apps (in no particular order) that I use on a daily basis:
 - [Skype](https://www.skype.com/en/download-skype/skype-for-computer/)
 - [Slack](https://slack.com/) — team and community chat
 - [Zoom](https://zoom.us/) — business face-to-face chat and group meetings
-- [ForkLift 3](https://binarynights.com/) — Dual-pane file manager for Mac
+- [ForkLift 3](https://binarynights.com/) — dual-pane file manager for Mac
 
 ## Graphics
 
@@ -69,8 +69,8 @@ My top several Mac apps (in no particular order) that I use on a daily basis:
 ## Misc
 
 - [Elmedia Player](https://mac.eltima.com/media-player.html)
-- [Audirvāna Origin](https://audirvana.com/audirvana-origin/) — Music Player & Hi-Res streaming services
-- [CleanMyMac 3](http://macpaw.com/cleanmymac) — tidying up Mac
+- [Audirvāna Origin](https://audirvana.com/audirvana-origin/) — music Player & Hi-Res streaming services
+- [CleanMyMac X](http://macpaw.com/cleanmymac) — tidying up Mac
 - [CleanShot X](https://cleanshot.com/)
 - [Gemini 2](http://macpaw.com/gemini)
 - [The Unarchiver](https://macpaw.com/the-unarchiver)
