@@ -1,4 +1,4 @@
-Software developers and designers are constantly searching for ways to optimise their daily workflow: to increase productivity, automate mundane tasks and increase overall efficiency on the job. Thankfully we have no shortage of software that aim to help us achieve optimum output.
+Software developers and designers are constantly searching for ways to optimize their daily workflow: to increase productivity, automate mundane tasks and increase overall efficiency on the job. Thankfully we have no shortage of software that aims to help us achieve optimum output.
 
 My top several Mac apps (in no particular order) that I use on a daily basis:
 
@@ -8,25 +8,17 @@ My top several Mac apps (in no particular order) that I use on a daily basis:
 - [Homebrew](http://brew.sh/) — package manager for OS X
 
 ## Development Routines
-
-- [WebStorm](https://www.jetbrains.com/webstorm/) — main IDE for mid-level/large projects
-- [Visual Studio Code](https://code.visualstudio.com/) — super lightweight and flexible text editor which is perfect for small apps and text operations.
-- [Tower 2](https://www.git-tower.com/) / Terminal — powerful Git client
+- [Visual Studio Code](https://code.visualstudio.com/) — super lightweight and flexible text editor which is perfect for daily app development and text operations.
+- [Tower 2](https://www.git-tower.com/mac) — powerful Git client
 - [Dash](https://kapeli.com/dash)
-- [Patterns](https://krillapps.com/patterns/) — The regex app
-- [Characters](http://getcharacters.com/)
-- [ColorSnapper 2](http://colorsnapper.com/)
-- [RulerSwift](http://www.tangyc.top/rulpoerswift/intro.html) — screen measuring tool
+- [ColorSlurp](https://colorslurp.com/)
+- [Free Ruler](https://apps.apple.com/us/app/free-ruler/id1483172210?mt=12) — screen measuring tool
 
 ## Database Management
 
 ### GUI
 
-- [Sequel Pro](http://www.sequelpro.com/) — MySQL
-- [SQLPro](https://www.sqlitepro.com/) — SQLite
-- [Robomongo](https://robomongo.org/) — MongoDB
-- [Postico](https://eggerapps.at/postico/) — PostgreSQL
-- [Redis Desktop Manager](https://redisdesktop.com/) — Redis
+- [TablePlus](https://tableplus.com/)
 
 ### Launchers
 
@@ -35,64 +27,57 @@ My top several Mac apps (in no particular order) that I use on a daily basis:
 - [Redis.app](https://jpadilla.github.io/redisapp/) — Redis runner
 
 ## Productivity
-
-- [Wunderlist](https://www.wunderlist.com/)
+- [Raycast](https://www.raycast.com/) — fast and configurable launcher with many [workflows](https://manual.raycast.com/) built-in.
+- [Things 3](https://culturedcode.com/things/)
 - [1Password](https://1password.com/)
-- [Evernote](https://evernote.com/)
+- [Notion](https://www.notion.so/)
 - [Tadam](http://tadamapp.com/) — simple Pomodoro timer
 - [HazeOver](https://hazeover.com/) — Turn distractions down and focus on your current task.
-- [Pomodoro Time Manager](http://pomodoro.desappstre.com/)
-- [Dropbox](https://www.dropbox.com/install)
-- [Spectacle](https://www.spectacleapp.com/) — window management application
-- [Fantastical 2](https://flexibits.com/fantastical)
-- [Alfred 3](https://www.alfredapp.com/)
-- [f.lux](https://justgetflux.com/) — makes my computer screen look like the room I'm in
-- [Brightness Slider](https://actproductions.net/free-apps/brightness-slider/)
-
-## Network
-
-- [Postman](https://www.getpostman.com/) — API workflow
-- [Airmail 3](http://airmailapp.com/)
-- [Skype](https://www.skype.com/en/download-skype/skype-for-computer/)
-- [Slack](https://slack.com/)
-- [Telegram](https://telegram.org/) — Modern messaging client
-- [µTorrent] (http://www.utorrent.com/intl/en/)
-- [Gyazo](https://gyazo.com/)
-- [Commander One PRO](http://mac.eltima.com/file-manager.html) — Dual-pane file manager for Mac
+- [Rectangle](https://rectangleapp.com/) — window management application
+- [Bartender](https://www.macbartender.com/)
+- [Itsycal](https://www.mowglii.com/itsycal/) — a tiny menu bar calendar
+- [Dropbox](https://www.dropbox.com/)
 
 ## Writing
 
-- [Marked 2](http://marked2app.com/)
-- [Optima](http://getoptima.ru/) — smart text refactor and beautifier
+- [iA Writer](https://ia.net/writer)
+
+## Network
+
+- [Postman](https://www.postman.com/) — API workflow
+- [Spark](https://sparkmailapp.com/)
+- [Skype](https://www.skype.com/en/download-skype/skype-for-computer/)
+- [Slack](https://slack.com/)
+- [µTorrent](http://www.utorrent.com/intl/en/)
+- [ForkLift 3](https://binarynights.com/) — Dual-pane file manager for Mac
 
 ## Graphics
 
-- [Xee³](http://xee.c3.cx/) — convenient image viewer and browser
-- [Sketch](https://www.sketchapp.com/)
-- [Adobe Photoshop CC](http://www.adobe.com/creativecloud/photography.html) — Adobe CC Photography plan
-- [Affinity Designer] (https://affinity.serif.com/en-us/designer/)
-- [ImageOptim](https://imageoptim.com/)
-- [ImageAlpha](https://pngmini.com/)
+- [Pixea](https://www.imagetasks.com/pixea/) — convenient image viewer and browser
+- [PhotoBulk](https://photobulkeditor.com/)
 
 ## Photography
 
-- [Adobe Lightroom CC](http://www.adobe.com/creativecloud/photography.html) — Adobe CC Photography plan
-- [Luminar](https://macphun.com/luminar) — Supercharged photo editor
-- [Aurora HDR 2017](https://aurorahdr.com/) — The world's most advanced HDR photo editor for Mac
+- [Capture One](https://www.captureone.com/en)
+    - [RNI All Films 5](https://www.reallyniceimages.com/store.html)
+
+## Quick Look Plugins
+
+- [qlImageSize](https://github.com/Nyx0uf/qlImageSize)
 
 ## Misc
 
-- [Elmedia Player](http://mac.eltima.com/media-player.html)
-- [Noizio](http://noiz.io/)
-- [VOX](https://vox.rocks/mac-music-player) — Music Player & SoundCloud Streamer
+- [Elmedia Player](https://mac.eltima.com/media-player.html)
+- [Audirvāna Origin](https://audirvana.com/audirvana-origin/) — Music Player & Hi-Res streaming services
 - [CleanMyMac 3](http://macpaw.com/cleanmymac)
-- [CapsLocker](https://itunes.apple.com/de/app/capslocker-feststelltasten/id1102304865?mt=12) — handy Caps Lock notifications
+- [CleanShot X](https://cleanshot.com/)
 - [Gemini 2](http://macpaw.com/gemini)
-- [The Unarchiver](http://unarchiver.c3.cx/unarchiver)
+- [The Unarchiver](https://macpaw.com/the-unarchiver)
 - [DaisyDisk](https://daisydiskapp.com/)
-- [HyperDock](https://bahoom.com/hyperdock)
+- [SuperDuper](https://shirt-pocket.com/SuperDuper/SuperDuperDescription.html)
+- [Lungo](https://sindresorhus.com/lungo)
 
 <hr />
 
 **Obsolete:** [Unclutter](http://unclutterapp.com/), [CheatSheet](https://www.mediaatelier.com/CheatSheet/), [Transmission](https://www.transmissionbt.com/download/), [Pomodoro Time Pro
-](http://xwavesoft.com/pomodoro-timer-pro-for-iphone-ipad-mac-os-x.html), [gfxCardStatus](https://gfx.io/), [Transmit 4](https://panic.com/transmit/)
+](http://xwavesoft.com/pomodoro-timer-pro-for-iphone-ipad-mac-os-x.html), [gfxCardStatus](https://gfx.io/), [Transmit 4](https://panic.com/transmit/), [ColorSnapper 2](http://colorsnapper.com/), [WebStorm](https://www.jetbrains.com/webstorm/), [Patterns](https://krillapps.com/patterns/), [Characters](http://getcharacters.com/), [Sequel Pro](http://www.sequelpro.com/), [SQLPro](https://www.sqlitepro.com/), [Robomongo](https://robomongo.org/), [Postico](https://eggerapps.at/postico/), [Redis Desktop Manager](https://redisdesktop.com/), [Evernote](https://evernote.com/), [Spectacle](https://www.spectacleapp.com/), [Fantastical 2](https://flexibits.com/fantastical), [Alfred 3](https://www.alfredapp.com/), [f.lux](https://justgetflux.com/), [Brightness Slider](https://actproductions.net/free-apps/brightness-slider/), [Marked 2](http://marked2app.com/), [Airmail 3](http://airmailapp.com/), [CapsLocker](https://itunes.apple.com/de/app/capslocker-feststelltasten/id1102304865?mt=12), [VOX](https://vox.rocks/mac-music-player), [Noizio](http://noiz.io/), [HyperDock](https://bahoom.com/hyperdock), [Xee³](https://theunarchiver.com/xee), [Gyazo](https://gyazo.com/), [Commander One PRO](http://mac.eltima.com/file-manager.html), [Sketch](https://www.sketchapp.com/), [Luminar](https://skylum.com/luminar), [Adobe Lightroom CC](http://www.adobe.com/creativecloud/photography.html), [Adobe Photoshop CC](http://www.adobe.com/creativecloud/photography.html), [Affinity Designer](https://affinity.serif.com/en-us/designer/), [ImageOptim](https://imageoptim.com/), [ImageAlpha](https://pngmini.com/)
