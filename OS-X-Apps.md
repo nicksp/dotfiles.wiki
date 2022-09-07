@@ -9,7 +9,7 @@ My top several Mac apps (in no particular order) that I use on a daily basis:
 
 ## Development Routines
 - [Visual Studio Code](https://code.visualstudio.com/) — super lightweight and flexible text editor which is perfect for daily app development and text operations.
-- [Tower 2](https://www.git-tower.com/mac) — effortless Git management
+- [Tower](https://www.git-tower.com/mac) — effortless Git management
 - [Dash](https://kapeli.com/dash)
 - [ColorSlurp](https://colorslurp.com/)
 - [Free Ruler](https://apps.apple.com/us/app/free-ruler/id1483172210?mt=12) — screen measuring tool
