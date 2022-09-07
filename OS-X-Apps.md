@@ -9,7 +9,7 @@ My top several Mac apps (in no particular order) that I use on a daily basis:
 
 ## Development Routines
 - [Visual Studio Code](https://code.visualstudio.com/) — super lightweight and flexible text editor which is perfect for daily app development and text operations.
-- [Tower 2](https://www.git-tower.com/mac) — powerful Git client
+- [Tower 2](https://www.git-tower.com/mac) — effortless Git management
 - [Dash](https://kapeli.com/dash)
 - [ColorSlurp](https://colorslurp.com/)
 - [Free Ruler](https://apps.apple.com/us/app/free-ruler/id1483172210?mt=12) — screen measuring tool
@@ -28,9 +28,9 @@ My top several Mac apps (in no particular order) that I use on a daily basis:
 
 ## Productivity
 - [Raycast](https://www.raycast.com/) — fast and configurable launcher with many [workflows](https://manual.raycast.com/) built-in.
-- [Things 3](https://culturedcode.com/things/)
-- [1Password](https://1password.com/)
-- [Notion](https://www.notion.so/)
+- [Things](https://culturedcode.com/things/) — personal TODO lists
+- [1Password](https://1password.com/) — passwords, credit cards, and other secure documents and notes.
+- [Notion](https://www.notion.so/) — tons of stuff: project planning, meeting notes, public documents.
 - [Tadam](http://tadamapp.com/) — simple Pomodoro timer
 - [HazeOver](https://hazeover.com/) — Turn distractions down and focus on your current task.
 - [Rectangle](https://rectangleapp.com/) — window management application
@@ -40,21 +40,22 @@ My top several Mac apps (in no particular order) that I use on a daily basis:
 
 ## Writing
 
-- [iA Writer](https://ia.net/writer)
+- [iA Writer](https://ia.net/writer) — notes and [Markdown](https://www.markdownguide.org/basic-syntax/) writing
 
 ## Network
 
 - [Postman](https://www.postman.com/) — API workflow
 - [Spark](https://sparkmailapp.com/)
 - [Skype](https://www.skype.com/en/download-skype/skype-for-computer/)
-- [Slack](https://slack.com/)
-- [µTorrent](http://www.utorrent.com/intl/en/)
+- [Slack](https://slack.com/) — team and community chat
+- [Zoom](https://zoom.us/) — business face-to-face chat and group meetings
 - [ForkLift 3](https://binarynights.com/) — Dual-pane file manager for Mac
 
 ## Graphics
 
 - [Pixea](https://www.imagetasks.com/pixea/) — convenient image viewer and browser
 - [PhotoBulk](https://photobulkeditor.com/)
+- [Figma](https://www.figma.com/) — for design
 
 ## Photography
 
@@ -69,7 +70,7 @@ My top several Mac apps (in no particular order) that I use on a daily basis:
 
 - [Elmedia Player](https://mac.eltima.com/media-player.html)
 - [Audirvāna Origin](https://audirvana.com/audirvana-origin/) — Music Player & Hi-Res streaming services
-- [CleanMyMac 3](http://macpaw.com/cleanmymac)
+- [CleanMyMac 3](http://macpaw.com/cleanmymac) — tidying up Mac
 - [CleanShot X](https://cleanshot.com/)
 - [Gemini 2](http://macpaw.com/gemini)
 - [The Unarchiver](https://macpaw.com/the-unarchiver)
